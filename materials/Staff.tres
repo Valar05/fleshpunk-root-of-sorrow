@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://7vsc4is3s23b"]
+
+[ext_resource type="Texture2D" uid="uid://bkyrqmx6dmqnq" path="res://textures/Bone_Scythe_0918005411_texture.png" id="1_w1gat"]
+[ext_resource type="Texture2D" uid="uid://bq41w4imhybij" path="res://textures/Bone_Scythe_0918005411_texture_metallic.png" id="2_hvdss"]
+[ext_resource type="Texture2D" uid="uid://b5mk5k665rl1o" path="res://textures/Bone_Scythe_0918005411_texture_normal.png" id="3_oa26v"]
+[ext_resource type="Texture2D" uid="uid://sej3kt1b27vs" path="res://textures/Bone_Scythe_0918005411_texture_roughness.png" id="4_p08ai"]
+
+[resource]
+albedo_texture = ExtResource("1_w1gat")
+metallic = 1.0
+metallic_texture = ExtResource("2_hvdss")
+roughness_texture = ExtResource("4_p08ai")
+normal_enabled = true
+normal_texture = ExtResource("3_oa26v")

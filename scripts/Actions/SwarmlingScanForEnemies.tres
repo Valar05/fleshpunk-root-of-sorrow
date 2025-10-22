@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ScanForEnemies" load_steps=2 format=3 uid="uid://dsak5qeebs4co"]
+
+[ext_resource type="Script" uid="uid://thelyynsy1ls" path="res://scripts/Actions/ScanForEnemies.gd" id="1_1duer"]
+
+[resource]
+script = ExtResource("1_1duer")
+radius = 20.0
+team_mask = 0
+name = "CloseDistance"
+priority = 10
+blocking = false
+cooldown_sec = 0.0
+metadata/_custom_type_script = "uid://thelyynsy1ls"

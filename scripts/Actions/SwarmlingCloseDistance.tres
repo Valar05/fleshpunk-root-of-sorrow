@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CloseDistance" load_steps=2 format=3 uid="uid://nvm13kximiks"]
+
+[ext_resource type="Script" uid="uid://cho8eqnb7l6q2" path="res://scripts/Actions/CloseDistance.gd" id="1_qfu1t"]
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("1_qfu1t")
+stop_range = 3.0
+move_speed = 4.0
+accel = 18.0
+turn_speed_deg = 540.0
+name = "Action"
+priority = 10
+blocking = true
+cooldown_sec = 0.0
+metadata/_custom_type_script = "uid://cho8eqnb7l6q2"

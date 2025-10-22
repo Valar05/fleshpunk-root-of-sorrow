@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3 uid="uid://cyoswedd34qsk"]
+
+[ext_resource type="Shader" uid="uid://cy2khp30yjylf" path="res://scripts/Slash.gdshader" id="1_586uk"]
+[ext_resource type="Texture2D" uid="uid://c0iu8pnv8d870" path="res://textures/SlashNormalMap.png" id="2_586uk"]
+[ext_resource type="Texture2D" uid="uid://c7he0jhsufry0" path="res://textures/SlashTex.png" id="3_aye18"]
+
+[resource]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("1_586uk")
+shader_parameter/slash_tex = ExtResource("3_aye18")
+shader_parameter/normal_map = ExtResource("2_586uk")
+shader_parameter/phase = 0.0
+shader_parameter/motion_span = 1.0
+shader_parameter/direction = 1.0
+shader_parameter/uv_scale = Vector2(1, 1)
+shader_parameter/uv_offset = Vector2(0, 0)
+shader_parameter/tint = Vector3(1, 1, 1)
+shader_parameter/strength = 1.0
+shader_parameter/fade = 0.0
+shader_parameter/refract_strength = 5.17
+shader_parameter/normal_tiling = 6.0
+shader_parameter/refract_mix = 5.525
+shader_parameter/tint_mul = 1.0
+shader_parameter/tint_fill = 0.0
+shader_parameter/show_uv = false
+shader_parameter/show_mask = false

@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" load_steps=5 format=3 uid="uid://mw23ftnm1pc6"]
+
+[ext_resource type="Texture2D" uid="uid://bkk7qxndkj127" path="res://textures/Spiked_Guardian_0917183149_texture.png" id="1_4kbdk"]
+[ext_resource type="Texture2D" uid="uid://c4avxct37gwyy" path="res://textures/Spiked_Guardian_0917183149_texture_metallic.png" id="2_m83jf"]
+[ext_resource type="Texture2D" uid="uid://bpomfwq4nag8k" path="res://textures/Spiked_Guardian_0917183149_texture_normal.png" id="3_bbflf"]
+[ext_resource type="Texture2D" uid="uid://5511wlubu7nj" path="res://textures/Spiked_Guardian_0917183149_texture_roughness.png" id="4_a66eh"]
+
+[resource]
+albedo_texture = ExtResource("1_4kbdk")
+metallic = 1.0
+metallic_texture = ExtResource("2_m83jf")
+roughness_texture = ExtResource("4_a66eh")
+normal_enabled = true
+normal_texture = ExtResource("3_bbflf")

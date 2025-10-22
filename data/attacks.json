@@ -1,0 +1,83 @@
+{
+	"staff":{
+		"light1":{
+			"name":"Anims_StaffLight1",
+			"path":"Anims/StaffLight1",
+			"can_move": 32,
+			"can_attack": 11,
+			"next_light":"light2",
+			"active":7,
+			"inactive":9,
+			"damage_multi":1,
+			"slash_start":5,
+			"hitbox":"slash",
+			"slash_pos":{"x":0,"y":1.2,"z":-0.598},
+			"slash_rot":{"x":0.1,"y":-0.6,"z":-25.0}
+		},
+		"light2":{
+			"name":"Anims_StaffLight2",
+			"path":"Anims/StaffLight2",
+			"can_move": 32,
+			"can_attack": 11,
+			"next_light":"light3",
+			"active":7,
+			"damage_multi":1,
+			"inactive":9,
+			"slash_start":5,
+			"hitbox":"slash",
+			"slash_pos":{"x":-0.231,"y":1.112,"z":-1.158},
+			"slash_rot":{"x":15.9,"y":-7.0,"z":-151.6}
+		},
+		"light3":{
+			"name":"Anims_StaffLight3",
+			"path":"Anims/StaffLight3",
+			"can_move": 32,
+			"can_attack": 11,
+			"active":8,
+			"damage_multi":1.5,
+			"inactive":10,
+			"hitbox":"slash",
+			"hitstop":4,
+			"slash_start":5,
+			"slash_pos":{"x":-0.213,"y":1.754,"z":-1.158},
+			"slash_rot":{"x":0.6,"y":-18.5,"z":157.9},
+			"next_light":"light4"
+		},
+		"light4":{
+			"name":"Anims_StaffLight4",
+			"path":"Anims/StaffLight4",
+			"can_move": 31,
+			"active":14,
+			"hitbox":"body",
+			"inactive":18,
+			"can_attack": 31,
+			"damage_multi":2,
+			"hitstop":6
+		},
+		"runLight":{
+			"name":"Anims_RunStaffLight",
+			"path":"Anims/RunStaffLight",
+			"can_move": 32,
+			"can_attack": 11,
+			"active":5,
+			"inactive":8,
+			"damage_multi":1.5,
+			"next_light":"light2",
+			"slash_start":5,
+			"slash_pos":{"x":0.481,"y":0.792,"z":-1.763},
+			"slash_rot":{"x":0.0,"y":9.4,"z":4.6}
+		},
+		"lash":{
+			"name":"Anims_Lash",
+			"path":"Anims/Lash",
+			"can_move":20,
+			"active":8,
+			"inactive":10,
+			"stab_start":7,
+			"damage_multi":1,
+			"hitstop":5,
+			"next_light":"light2",
+			"can_attack":18
+		}
+	}
+}
